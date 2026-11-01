@@ -117,13 +117,12 @@ ZYRAXON is built as one engine with several surfaces on top of it:
 | **CLI** | The same engine, driven from the terminal |
 | **MCP Hub** | Hundreds of integrations, in one place |
 
-All of them share one session store — which is why a conversation can move between
-them, and why **[export and import](Session-Export-and-Import)** works at all.
+All of them share one session store, so a conversation can move between them.
 
 ---
 
 <div align="center">
 
-[**← Home**](Home) · [**The Founder's Story**](The-Founders-Story) · [**Export and Import →**](Session-Export-and-Import)
+[**← Home**](Home) · [**The Founder's Story**](The-Founders-Story) · [**Roadmap →**](Roadmap)
 
 </div>

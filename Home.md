@@ -27,7 +27,6 @@
 |:--|:--|
 | **[The Founder's Story](The-Founders-Story)** | Who built ZYRAXON, and why — in his own words |
 | **[What ZYRAXON Is](What-ZYRAXON-Is)** | The engine, the tools, the numbers |
-| **[Session Export and Import](Session-Export-and-Import)** | Carry a whole conversation to another machine |
 | **[Roadmap](Roadmap)** | The promise: a company at one hundred thousand stars |
 | **[Support the Project](Support-the-Project)** | How to help, and what it unlocks |
 
@@ -93,24 +92,6 @@ Each tier is cumulative, so unlocking one grants every tier beneath it.
 - **It is provider-agnostic.** Bring your own model, or use ours.
 - **It is one install.** The same binary that writes your code also runs your shell,
   drives your browser, signs in to the apps you already use, and streams your screen.
-
----
-
-## 🗓️ The latest release
-
-### v19.0.7 — Session Export and Import
-
-**Your conversations are now yours to carry.**
-
-A conversation used to live in the database of the machine that created it, so it
-could not leave. This release gives a session a way out — and a way back in.
-
-Open **Settings → Sessions**, press **Export**, and ZYRAXON writes the whole
-conversation — every message, every part, the cost, the token counts — into one
-portable file. Keep it on Google Drive, a USB stick, an email to yourself. On the
-new machine, press **Import**, and the session comes back and opens immediately.
-
-→ **[Read the full story](Session-Export-and-Import)**
 
 ---
 

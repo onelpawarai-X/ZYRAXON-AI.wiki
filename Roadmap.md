@@ -82,6 +82,6 @@ That is the deal, and I am keeping my half of it.
 
 <div align="center">
 
-[**← Export and Import**](Session-Export-and-Import) · [**Home**](Home) · [**Support the Project →**](Support-the-Project)
+[**← What ZYRAXON Is**](What-ZYRAXON-Is) · [**Home**](Home) · [**Support the Project →**](Support-the-Project)
 
 </div>
